@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Modern Premium Red Palette -->
+    <color name="primary">#E63946</color>
+    <color name="primary_dark">#D62828</color>
+    <color name="primary_light">#FFF1F2</color>
+    <color name="accent">#457B9D</color>
+    
+    <color name="background">#F8F9FA</color>
+    <color name="surface">#FFFFFF</color>
+    
+    <color name="text_primary">#1D3557</color>
+    <color name="text_secondary">#457B9D</color>
+    <color name="text_hint">#A8DADC</color>
+    
+    <color name="success">#2A9D8F</color>
+    <color name="error">#E63946</color>
+    <color name="warning">#F4A261</color>
+</resources>

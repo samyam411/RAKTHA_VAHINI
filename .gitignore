@@ -1,0 +1,49 @@
+# Binary files
+*.zip
+*.apk
+*.dex
+*.ap_
+*.bin
+
+# Built objects and native libraries
+bin/
+gen/
+obj/
+
+# Android Studio and IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+.idea/workspace.xml
+.idea/libraries
+.idea/modules.xml
+.idea/tasks.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+
+# Gradle
+.gradle/
+build/
+app/build/
+*/build/
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# Log Files
+*.log
+
+# Android Studio Captures
+captures/
+
+# NDK
+.externalNativeBuild
+.cxx
+
+# Secrets
+google-services.json
+
+# System Files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Rakta-Vahini</string>
+    <string name="search_hint">Search Blood Group (e.g. O+)</string>
+    <string name="title_donors">Available Donors</string>
+    <string name="title_dashboard">Dashboard</string>
+    <string name="btn_call">Call</string>
+    
+    <!-- MainActivity -->
+    <string name="guest_user">Guest User</string>
+    <string name="requests_coming_soon">Blood Requests coming soon</string>
+    <string name="refreshing_data">Refreshing data...</string>
+    <string name="location_not_available">Location not available</string>
+    <string name="status_all_donors">Showing all available donors</string>
+    <string name="status_nearby_donors">Showing eligible donors within 20km</string>
+    <string name="status_filter_group">Filtering by Group: %s</string>
+    <string name="donor_location_set">Donor location set: %1$.2f, %2$.2f</string>
+    <string name="balance_format">Balance: ₹ %.2f</string>
+    <string name="greeting_format">Hello, %s!</string>
+    <string name="status_ready">You are ready to donate!</string>
+    <string name="status_ready_desc">It\'s been more than 90 days since your last donation.</string>
+    <string name="status_rest">You are in rest period</string>
+    <string name="status_rest_desc">Thank you for your recent donation. You can donate again soon.</string>
+    <string name="donor_added_success">Donor added successfully!</string>
+    <string name="fill_all_fields">Please fill all fields</string>
+    <string name="emergency_request_posted">Emergency blood request posted!</string>
+    <string name="donors_loaded_format">%d donors loaded</string>
+    <string name="failed_load_donors">Failed to load donors: %s</string>
+    
+    <!-- Buttons -->
+    <string name="btn_add_donor">Add Donor</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_post_emergency">Post Emergency</string>
+    <string name="btn_ok">OK</string>
+    
+    <!-- ProfileActivity -->
+    <string name="currency_format">₹ %.2f</string>
+    <string name="never">Never</string>
+    <string name="failed_load_profile">Failed to load profile</string>
+    <string name="profile_updated">Profile updated successfully!</string>
+    <string name="update_failed_format">Update failed: %s</string>
+    <string name="donation_logged_title">Donation Logged!</string>
+    <string name="donation_logged_message">Thank you for donating blood and saving a life! ₹500 has been credited to your account.\n\n👍 Keep up the great work!</string>
+    
+    <!-- LoginActivity -->
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Sign in to save lives today</string>
+    <string name="hint_email">Email Address</string>
+    <string name="hint_password">Password</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="btn_sign_in">Sign In</string>
+    <string name="no_account">Don\'t have an account? </string>
+    <string name="register">Register</string>
+    <string name="fill_in_fields">Please fill in all fields</string>
+    <string name="auth_failed_format">Authentication failed: %s</string>
+    <string name="registration_success">Registration successful!</string>
+    <string name="registration_failed_format">Registration failed: %s</string>
+    
+    <!-- Dialogs -->
+    <string name="title_add_donor">Add New Donor</string>
+    <string name="hint_full_name">Full Name</string>
+    <string name="hint_blood_group">Blood Group</string>
+    <string name="hint_phone_number">Phone Number</string>
+    <string name="btn_select_location">Select Location on Map</string>
+    <string name="title_emergency">Emergency Blood Request</string>
+    <string name="hint_hospital_name">Hospital Name</string>
+    <string name="hint_blood_needed">Blood Group Needed (e.g. B-)</string>
+    <string name="emergency_disclaimer">This will notify all available donors in your area.</string>
+    <string name="location_selected">Location Selected ✓</string>
+    <string name="failed_save_user">Failed to save user data: %s</string>
+    <string name="location_set_format">Location set: %1$.2f, %2$.2f</string>
+    <string name="distance_format">%.1f km away</string>
+    <string name="nearby">(Nearby)</string>
+    <string name="distance_unknown">Distance unknown</string>
+    <string name="eligible">Eligible to donate</string>
+    <string name="eligible_after">Eligible after: %s</string>
+    <string name="never_donated">Never donated before</string>
+</resources>
